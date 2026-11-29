@@ -58,6 +58,8 @@ The project uses the **TrashNet dataset**, containing 2,527 images distributed a
 | Trash | 137 |
 | **Total** | **2,527** |
 
+**Dataset Source:** [TrashNet Dataset](https://drive.google.com/drive/folders/18eogEPangFamYr-nBaDnN_O9j0QqK4YK?usp=sharing)
+
 ## Deep Learning Models
 
 Two Deep Learning approaches were developed and compared:
